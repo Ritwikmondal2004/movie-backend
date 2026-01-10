@@ -7,7 +7,6 @@ const movieSchema = new Schema(
       type: String,
       required: true,
       minlength: 5,
-      
     },
     description: {
       type: String,
